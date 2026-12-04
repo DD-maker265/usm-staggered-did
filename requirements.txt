@@ -1,0 +1,8 @@
+# Tested with Python 3.12 on Windows
+pandas>=2.2
+numpy>=1.26
+matplotlib>=3.9
+openpyxl>=3.1        # USDA .xlsx tables
+pypdf>=4.0           # archived SBP table (PDF)
+access_parser>=0.0.6 # 2021/2023 SADC .mdb (no MS Office needed)
+differences==0.3.0   # Callaway-Sant'Anna ATTgt; 0.3.0 pinned (wald kwarg workaround in code)
